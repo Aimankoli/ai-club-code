@@ -12,7 +12,7 @@ API_KEY = os.getenv("OPENAI_API_KEY")  # load key from environment variable
 
 client = OpenAI(api_key=API_KEY)  # pass key to client
 
-TEMPERATURE = 0.7  # change this: 0 = deterministic, 1 = creative
+TEMPERATURE = 2.0  # change this: 0 = deterministic, 1 = creative
 
 response = client.chat.completions.create(
     model="gpt-4o-mini",  # cheap and fast model
