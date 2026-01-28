@@ -1,0 +1,1 @@
+Explain what a variable is in programming. Use a simple analogy. Keep it to 2 sentences. Audience: 10 year old.

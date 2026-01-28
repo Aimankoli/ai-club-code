@@ -1,0 +1,1 @@
+Explain what a variable is in programming.
